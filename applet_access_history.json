@@ -1,0 +1,25 @@
+{
+  "applets": [{
+    "lastAccessTime": "2026-02-01T02:28:51.597925Z",
+    "firstAccessTime": "2025-12-27T15:34:14.287662Z",
+    "source": {
+      "drive": {
+        "resourceId": "13EEeS7-msTtgOinHorNG9KG4p4X9tj_r",
+        "revisionId": "0B-bfYQ-X5NISZE55L2tTNDF5Qjh6d0k0blB6QXlCYktyNHFrPQ"
+      }
+    },
+    "name": "OmniRide",
+    "description": "A comprehensive ride-hailing dashboard that aggregates electric-only mobility services like RoamAir, Spiro, and BasiGo with AI-powered carbon tracking."
+  }, {
+    "lastAccessTime": "2026-02-01T02:20:29.576094Z",
+    "firstAccessTime": "2026-01-14T06:26:36.396553Z",
+    "source": {
+      "drive": {
+        "resourceId": "1SGbwmAylvVMnUSVPbjTAKLFe5QYPjAjv",
+        "revisionId": "0B-bfYQ-X5NISbWR6L2d5WWpWbm8vNkVEa05SSHNUUU8vcXprPQ"
+      }
+    },
+    "name": "True Max Construction",
+    "description": "A high-performance React application for True Max Construction Company Ltd, featuring AI-powered construction consultation and modern architectural design."
+  }]
+}
